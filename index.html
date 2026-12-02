@@ -70,7 +70,7 @@
       <h2 id="overview-title" data-en="What TwinDiff does">TwinDiff ne yapar?</h2>
       <div class="overview-grid">
         <article><svg class="icon" aria-hidden="true"><use href="#split"/></svg><h3 data-en="Compare locally">Yerelde karşılaştırın</h3><p data-en="Compare two builds or files on your own computer.">İki derlemeyi veya dosyayı kendi bilgisayarınızda karşılaştırın.</p></article>
-        <article><svg class="icon" aria-hidden="true"><use href="#shield"/></svg><h3 data-en="Program boards safely">Kartı güvenle programlayın</h3><p data-en="Review the plan before writing. TwinDiff backs up the board and checks the write by reading it back.">Yazmadan önce planı inceleyin. TwinDiff yedek alır ve yazdığını geri okuyarak doğrular.</p></article>
+        <article><svg class="icon" aria-hidden="true"><use href="#shield"/></svg><h3 data-en="Program boards safely">Kartı güvenle programlayın</h3><p data-en="Review the plan before writing. TwinDiff backs up the board and checks every write.">Yazmadan önce planı inceleyin. TwinDiff yedek alır ve her yazmayı kontrol eder.</p></article>
         <article><svg class="icon" aria-hidden="true"><use href="#chip"/></svg><h3 data-en="Compile with k8cc">k8cc ile derleyin</h3><p data-en="TwinDiff’s own C compiler, k8cc, is checked against GCC’s test suites.">TwinDiff’in kendi C derleyicisi k8cc, GCC’nin test setleriyle sınanır.</p></article>
       </div>
       <p class="why"><strong data-en="Why?">Neden?</strong> <span data-en="Firmware teams need to know exactly what changed between two builds and what is on the chip.">Firmware ekipleri iki derleme arasında tam olarak neyin değiştiğini ve çipte ne olduğunu bilmelidir.</span></p>
@@ -111,7 +111,7 @@
         <li><span class="node"><svg class="icon"><use href="#shield"/></svg></span><strong data-en="Program safely">Karta güvenli yükle</strong></li>
         <li><span class="node"><svg class="icon"><use href="#trace"/></svg></span><strong data-en="Evidence">Kanıt</strong></li>
       </ol>
-      <div class="safety"><h3 data-en="Before the first write">İlk yazmadan önce</h3><div><p data-en="Programming is off by default. TwinDiff prepares a plan and asks for a confirmation token. It backs up the board before writing.">Programlama varsayılan olarak kapalıdır. TwinDiff önce planı hazırlar ve bir onay kodu ister. Yazmadan önce yedek alır.</p><p data-en="The bootloader area is protected. TwinDiff reads the data back to check the write. It stops on failure.">Önyükleyici alanı korunur. TwinDiff yazılan veriyi geri okuyarak doğrular. Hata durumunda işlemi durdurur.</p></div></div>
+      <div class="safety"><h3 data-en="Before the first write">İlk yazmadan önce</h3><div><p data-en="Programming is off by default. Every write needs your explicit approval and is backed up first.">Programlama varsayılan olarak kapalıdır. Her yazma işlemi sizin açık onayınızı ister ve önce yedek alınır.</p><p data-en="The bootloader area is protected. TwinDiff checks every write and stops on failure.">Önyükleyici alanı korunur. TwinDiff her yazmayı kontrol eder, hata durumunda işlemi durdurur.</p></div></div>
     </div></section>
     <section class="section wrap" id="compiler" aria-labelledby="compiler-title">
       <p class="eyebrow"><span class="index-mark" aria-hidden="true"></span><span data-en="Compiler tests">Derleyici testleri</span></p>
